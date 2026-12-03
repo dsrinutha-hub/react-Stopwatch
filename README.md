@@ -1,16 +1,79 @@
-# React + Vite
+# ⏱️ React Stopwatch
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple and professional Stopwatch application built using **React.js, JavaScript, and CSS**.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Start the stopwatch.
+- Stop and pause the timer.
+- Reset the timer to zero.
+- Real-time timer updates.
+- Responsive user interface.
+- Modern UI with glassmorphism design.
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6)
+- HTML5
+- CSS3
+- Vite
 
-## Expanding the Oxlint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+stopwatch/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   ├── stopwatch.jsx
+│   └── index.css
+├── index.html
+├── package.json
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+2. Navigate to the project:
+
+```bash
+cd stopwatch
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in your terminal.
+
+## 🎯 Learning Outcomes
+
+- Understanding React components.
+- Using React Hooks (`useState` and `useEffect`).
+- Handling click events.
+- Working with JavaScript timers.
+- Styling React applications using CSS.
+
+## 👩‍💻 Author
+
+**Srinutha Devara**
+
+Aspiring Python Full Stack Developer | React.js Learner
+
+GitHub: dsrinutha-hub
